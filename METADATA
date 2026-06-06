@@ -7,11 +7,12 @@ third_party {
     type: HOMEPAGE
     value: "https://pypi.org/project/oauth2client"
   }
-  url {
-    type: GIT
-    value: "https://github.com/google/oauth2client"
+  identifier {
+    type: "Git"
+    value: "https://github.com/google/oauth2client.git"
+    version: "ae73312942d3cf0e98f097dfbb40f136c2a7c463"
+    closest_version: "v3.0.0"
   }
-  version: "v3.0.0"
-  license_type: NOTICE
   last_upgrade_date { year: 2018 month: 6 day: 6 }
+  license_type: NOTICE
 }
